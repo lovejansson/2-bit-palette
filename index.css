@@ -397,14 +397,6 @@ sl-button {
 
 #alert-error {
     --sl-spacing-large: 0.5rem;
-   
-}
-
-#alert-error::part(base) {
- position: fixed;
-top: 1rem; 
-right: 50%;
-transform: translateX(50%)
 }
 
 #lospec-palette {

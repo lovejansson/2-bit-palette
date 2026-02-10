@@ -367,7 +367,7 @@ async function main() {
       }
       btnLospecSearch.children[0].classList.remove("hidden");
       btnLospecSearch.children[1].classList.add("hidden");
-      inputLospecSearch.value = "";
+     
     }
   });
 
