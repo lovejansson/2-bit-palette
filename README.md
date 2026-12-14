@@ -11,4 +11,4 @@ A web tool for choosing a 2-bit palette using the HSV color model.
 ## Tech stack
 
 * [Typescript](https://www.typescriptlang.org/) - Lang for the web
-* [Vite] (https://www.typescriptlang.org/) - Build tool for the web 
+* [Vite](https://www.typescriptlang.org/) - Build tool for the web 
