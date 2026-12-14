@@ -1,5 +1,6 @@
-# 2-bit palette 
-A simple web tool for choosing a 2-bit palette using the HSV color model. 
+# 2-bit palette
+
+A web tool for choosing a 2-bit palette using the HSV color model. 
 
 ## Features
 
@@ -7,6 +8,7 @@ A simple web tool for choosing a 2-bit palette using the HSV color model.
 * Search for palette at [Lospec](https://lospec.com/) to test it out on the images provided. 
 * Export palette in PNG, HEX (plain text), Paint (ARGB hex text), GIMP (.gpl), JASC-PAL (.pal), ASE (.ase), Lospec (.json).
 
-# Tech stack
-[Typescript](https://www.typescriptlang.org/)
-[Vite](https://vite.dev/)
+## Tech stack
+
+* [Typescript](https://www.typescriptlang.org/)
+* [Vite](https://vite.dev/)
